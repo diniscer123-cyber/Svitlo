@@ -104,7 +104,7 @@ def send_photo(photo_url: str, caption: str = "") -> None:
 
 
 def _clean_text(text: Optional[str]) -> Optional[str]:
-    if not text:
+        if not isinstance(text, str):
         return None
     t = re.sub(r"\s+", " ", text).strip()
     return t or None
